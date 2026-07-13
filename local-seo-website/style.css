@@ -1,0 +1,977 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Soft, soothing pink-to-white gradient */
+    background: linear-gradient(180deg, #f9c8d8 0%, #ffffff 100%);
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    height: 100vh;
+    color: #1e293b;
+}
+
+.full-page {
+    scroll-snap-align: start;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 5%;
+}
+
+/* Header */
+
+header {
+    position: absolute;
+    width: 100%;
+    top: 20px; /* Space from the very top of the page */
+    z-index: 100;
+    padding: 0 5%;
+}
+
+.nav-container {
+    background: #ffffff; /* White box background */
+    padding: 10px 30px;
+    border-radius: 50px; /* Highly rounded corners */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Subtle shadow for "floating" look */
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+.logo {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: #1e293b;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #475569;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+/* Hero Section Layout */
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.badge {
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+h1 { font-size: 3.5rem; margin-bottom: 20px; line-height: 1.1; }
+
+.hero-actions { display: flex; gap: 15px; margin: 25px 0; }
+
+/* Image Container */
+.hero-image-container {
+    background: white;
+    padding: 15px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-image-container img { width: 100%; border-radius: 16px; display: block; }
+
+/* Buttons */
+.primary-btn {
+    /* Change to your preferred shade of purple */
+    background: #8b5cf6; 
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease; /* Makes the hover effect smooth */
+}
+
+/* Optional: Add a slightly darker purple on hover */
+.primary-btn:hover {
+    background: #7c3aed;
+}
+
+.secondary-btn { background: white; border: 1px solid #cbd5e1; padding: 12px 24px; border-radius: 8px; cursor: pointer; }
+
+.platform-note {
+    font-size: 0.85rem;
+    font-weight: 700; /* Bold */
+    color: #2563eb;   /* Attractive Blue */
+    margin-top: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase; /* Makes it look professional */
+    transition: color 0.3s ease;
+    cursor: default;
+}
+
+/* Optional: Add a subtle hover effect to make it feel more "tech-forward" */
+.platform-note:hover {
+    color: #1e40af; /* Slightly darker blue on hover */
+}
+.actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.icon-btn {
+    background: none;
+    border: 1px solid #e2e8f0;
+    border-radius: 50%;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+/* How it Works Section */
+.works-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sub-heading {
+   color: #2563eb;
+    font-size: 0.9rem; /* Slightly larger for visibility */
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.works-content h2 {
+   font-size: 3rem; /* Made the main heading bigger */
+    font-weight: 800; /* Added bold */
+    margin: 15px 0 40px 0;
+    color: #0f172a;
+}
+
+/* Feature Cards */
+.feature-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-line {
+    font-size: 1rem; /* Scaled down to fit the layout better */
+}
+
+.content-text-large {
+    flex: 1; /* Allows text to take available space */
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.card .icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* Blue Stats Banner */
+.stats-banner {
+   /* Updated to a vibrant Purple-Blue gradient */
+    background: linear-gradient(90deg, #6d28d9 0%, #230123 100%);
+    color: white;
+    padding: 35px;
+    border-radius: 20px;
+    margin-top: 50px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.stats-banner strong {
+    color: #fbbf24; /* Matching the orange highlight */
+}
+
+/* Split Layout for Page 3 */
+.split-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.content-text h2 {
+    font-size: 3rem;
+    margin: 15px 0;
+    line-height: 1.1;
+}
+
+.content-text p {
+    color: #475569;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+/* Checklist Styling */
+.check-list {
+    list-style: none;
+}
+.check-list .tick {
+    color: #10b981;       /* Professional Emerald Green */
+    font-weight: 900;     /* Extra Bold */
+    margin-right: 12px;   /* Space between tick and text */
+    font-size: 1.2rem;    /* Slightly larger to make it pop */
+}
+
+.check-list li {
+   display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-weight: 500;
+    color: #1e293b;
+}
+
+/* Image Container */
+.content-image img {
+    width: 100%;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+/* Reversed Split Layout for Page 4 */
+.split-content-reversed {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Ensure the image container has the same styling */
+.content-image img {
+    width: 100%;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Maintain consistency with Page 3 checklist */
+.check-list .tick {
+    color: #10b981;
+    font-weight: 900;
+    margin-right: 12px;
+    font-size: 1.2rem;
+}
+/* Circular Tick Mark */
+.circle-tick {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;       /* Size of the circle */
+    height: 24px;      /* Size of the circle */
+    background-color: #d1fae5; /* Light green background */
+    color: #10b981;    /* Bold green checkmark */
+    border-radius: 50%; /* Makes it a circle */
+    font-weight: 900;
+    margin-right: 15px;
+    font-size: 0.8rem;
+}
+
+/* Bold Keywords */
+.check-list li strong {
+    color: #1e293b; /* Slightly darker to make it pop */
+    font-weight: 700;
+}
+
+.check-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #2658bc;
+}
+/* Review Card Styling */
+.review-box {
+    max-width: 500px; /* Limits how wide the review box can grow */
+    margin-left: auto;
+}
+
+.customer-review {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.ai-reply {
+    background: #eff6ff;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #dbeafe;
+}
+
+.label-blue {
+    color: #2563eb;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.keyword-tag {
+    color: #497cc3;
+    font-size: 0.7rem;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.stars {
+    color: #fbbf24;
+    margin-bottom: 20px;
+}
+/* Larger Text Styles */
+.content-text-large h2 {
+    font-size: 2.5rem; /* Reduced from 3.5rem for better proportions */
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.content-text-large p {
+    font-size: 1.1rem; /* Reduced from 1.3rem */
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.check-list-large li {
+    font-size: 1.2rem; /* Larger list items */
+    margin-bottom: 20px;
+}
+
+/* Sentiment Box Styling */
+.sentiment-box {
+    background: white;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.rating-number {
+    font-size: 4rem;
+    margin: 10px 0;
+}
+
+.tag-cloud {
+    display: flex;       /* Aligns items in a row */
+    flex-wrap: nowrap;   /* Prevents wrapping to a new line */
+    gap: 10px;           /* Adds space between the tags */
+    overflow-x: auto;    /* Optional: allows horizontal scroll if screen is too small */
+}
+
+.tag-cloud span {
+    display: inline-block;
+    background: #f1f5f9;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.section-label {
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-top: 20px;
+}
+
+/* Styling for "What Customers Love" - Green */
+.love-label {
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: #10b981; /* Professional green */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Styling for "What to Improve" - Red */
+.improve-label {
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: #ed5b5b; /* Professional red */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Custom color for just the 'Friendly staff' background */
+.custom-tag {
+    background: #e4fded !important; /* Replace this hex code with your desired color */
+    color: #065f46;               /* Adjust text color for readability */
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+/* Styling for the second group */
+.improve-tag {
+    background: #fee2e2 !important; /* Light red background */
+    color: #991b1b;               /* Dark red text */
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+/* Increased Font Sizing for Page 7 */
+.content-text-large h2 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.content-text-large p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+
+.coming-soon {
+  color: #b45309;          /* Slightly muted amber/orange for readability */
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 0.7rem;       /* Reduced size */
+    letter-spacing: 1.2px;   /* Added spacing for a premium look */
+    text-transform: uppercase;
+    margin-bottom: 8px;      /* Tighter spacing to the heading */
+}
+
+/* Interactive Box Styling */
+.review-box {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.active-tag {
+    background: #5349ff !important;
+    color: white !important;
+}
+
+.generated-review {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    margin-top: 25px;
+    border: 1px solid #e2e8f0;
+}
+
+.ai-status {
+    color: #10b981;
+    font-weight: 800;
+    font-size: 0.8rem;
+    margin-top: 10px;
+}
+
+.primary-btn {
+    background: #2b26c5;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+/* Dashboard Card Styling */
+.dashboard-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 24px;
+    padding: 24px;
+    width: 400px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+.db-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.perf-title { font-size: 1.8rem; font-weight: 700; color: #1e293b; margin: 0; }
+.date-pill { background: #f1f5f9; color: #64748b; padding: 6px 12px; border-radius: 20px; font-weight: 500; }
+
+.business-card { background: #f8fafc; padding: 15px; border-radius: 12px; display: flex; align-items: center; gap: 12px; margin-bottom: 15px; }
+.status-text { color: #059669; font-weight: 600; }
+
+.stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.stat-box { background: #f8fafc; padding: 16px; border-radius: 16px; }
+.stat-val { font-size: 1.5rem; font-weight: 700; margin: 8px 0 4px; }
+.stat-label { color: #64748b; font-size: 0.9rem; }
+
+.bar-chart { display: flex; align-items: flex-end; gap: 8px; height: 60px; margin-top: 10px; }
+.bar { width: 35px; border-radius: 6px; }
+.bar.light { background: #cbd5e1; height: 60%; }
+.bar.dark { background: #0055ff; height: 100%; }
+
+.stat-item {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.stat-item span {
+    display: block;
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 500;
+}
+.trend-header {
+    display: flex;                /* Activates flexbox */
+    justify-content: space-between; /* Forces max space between items */
+    align-items: center;          /* Centers them vertically */
+    margin-bottom: 15px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: #475569;
+}
+.trend-arrow {
+    color: #10b981; 
+    font-size: 1.2rem;
+    /* Removed margin so it sits flush to the edge if needed */
+}
+/* Simple Bar Chart */
+.bar-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    height: 100px;
+}
+
+.bar-chart {
+    display: flex;
+    align-items: flex-end; /* This aligns bars to the bottom */
+    gap: 12px;
+    height: 100px;        /* Fixed height for the container */
+    padding-bottom: 5px;
+}
+
+.bar {
+    width: 40px;
+    border-radius: 8px; /* This makes the corners round */
+}
+
+.bar {
+    width: 40px;
+    border-radius: 8px; /* Rounded corners */
+}
+
+/* Define specific heights for the "step" effect */
+.light-bar { background: #d1d9e6; height: 30px; }
+.light-bar:nth-child(2) { height: 50px; }
+.light-bar:nth-child(3) { height: 35px; }
+
+.dark-bar { background: #0055ff; height: 70px; }
+.dark-bar:nth-child(5) { height: 80px; }
+.dark-bar:nth-child(6) { height: 95px; 
+}
+.info-box {
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+    font-size: 0.95rem;
+}
+
+.business-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 30px auto; /* Centers the grid */
+    
+}
+
+.biz-card {
+    background: #f8fafc;
+    padding: 15px 20px; 
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    
+}
+
+.biz-card:hover { transform: translateY(-5px); }
+
+.action-bar {
+    background: #9929d2; /* Brand Blue */
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.whatsapp-btn {
+    background: rgb(237, 225, 236);
+    color: #172c88;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#who-its-for .full-page {
+    max-width: 1000px; /* Restrict width to keep cards from getting too wide */
+    margin: 0 auto;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.price-card {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    border: 1px solid #e2e8f0;
+    width: 100%;
+    max-width: 420px; /* Limits the width so text doesn't look giant */
+    flex: 1;
+}
+
+.popular {
+    border: 2px solid #3b82f6; /* Blue border for highlight */
+    position: relative;
+}
+
+.popular-tag {
+    position: absolute;
+    top: -12px;
+    background: #f59e0b;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+.price-card h3 {
+    font-size: 1.25rem; /* Slightly smaller to fit the card */
+    margin-bottom: 10px;
+}
+.price {
+    font-size: 2.2rem;  /* Reduced from 3rem to prevent wrapping */
+    font-weight: 800;
+    margin: 10px 0;
+    line-height: 1.1;
+}
+.price span {
+    font-size: 0.9rem;  /* Sub-text "per month" smaller */
+    color: #64748b;
+    display: block;
+}
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.features li {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.pricing-toggle {
+    display: inline-flex;
+    background: #ffffff;
+    padding: 3px;             /* Reduced padding for smaller look */
+    border-radius: 50px;
+    border: 1px solid #e2e8f0;
+    margin: 20px auto;        /* Centers it above cards */
+    width: fit-content;
+}
+.toggle-btn {
+    padding: 8px 20px;       /* Smaller padding */
+    font-size: 0.85rem;      /* Smaller font */
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.toggle-btn.active {
+    background: #0055ff;     /* Active blue */
+    color: white;
+}
+
+.toggle-btn.inactive {
+    background: transparent;
+    color: #64748b;          /* Inactive grey */
+}
+
+.save-badge {
+    background: #f59e0b;     /* Orange badge */
+    color: white;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    margin-left: 8px;
+    font-weight: 800;
+}
+.services-wrapper {
+    display: flex;
+    gap: 60px;
+    padding: 80px 10%;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services-left { flex: 2; }
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+.service-card h3 { font-size: 1.1rem; margin: 10px 0; }
+.service-card p { font-size: 0.9rem; color: #64748b; }
+.full-width { grid-column: span 2; }
+
+/* The Purple-Blackish Gradient Box */
+.cta-gradient-box {
+    flex: 1;
+    /* Purple to Blackish Gradient */
+    background: linear-gradient(160deg, #4c1d95 0%, #1e1b4b 50%, #000000 100%);
+    color: white;
+    
+    /* Increase height/length */
+    padding: 60px 40px;      /* Increased vertical padding (60px) makes it taller */
+    min-height: 400px;       /* Set a minimum height to force it to be longer */
+    
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;  /* Stack items vertically */
+    justify-content: center;
+}
+
+.cta-gradient-box h3 { font-size: 2rem; 
+    margin-bottom: 15px; }
+.cta-gradient-box p { color: #cbd5e1; 
+    margin-bottom: 40px;     /* Increased spacing below text */
+    font-size: 1.1rem;}
+
+.whatsapp-btn {
+    background: #f59e0b;
+    color: black;
+    border: none;
+    padding: 12px 24px;   /* Keep padding */
+    border-radius: 12px;
+    font-weight: 700;
+    
+    /* REMOVE OR CHANGE THIS: */
+    /* width: 100%;  <-- This is what is making it stretch! */
+    
+    /* ADD THIS INSTEAD: */
+    width: auto;          /* Only as wide as the text inside */
+    min-width: 180px;     /* Set a sensible minimum so it's not too small */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.reviews-section {
+    padding: 80px 10%; /* Adds 80px space top/bottom and 10% on sides */
+    background-color: #ffffff; /* Or keep your light pink/white background */
+}
+
+.reviews-grid {
+    display: flex;
+    gap: 20px;
+    margin: 40px 0; /* Ensures space between the heading and the cards */
+}
+.review-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    flex: 1;
+}
+
+.stars { color: #f59e0b; margin-bottom: 15px; font-size: 1.2rem; }
+
+.reviewer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    background: #0055ff;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.read-more-btn {
+    background: transparent;
+    border: 1px solid #e2e8f0;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.faq-section { padding: 80px 10%; max-width: 900px; margin: 0 auto; }
+
+.faq-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: border 0.3s ease;
+    background: #f8fafc; /* Light background as seen in your image */
+}
+
+.faq-item.active { border-color: #3b82f6; } /* Blue border when open */
+
+.faq-header { display: flex; justify-content: space-between; align-items: center; }
+
+.faq-title { font-size: 1.1rem; font-weight: 700; margin: 0; }
+
+.faq-content {
+    display: none; /* Hidden by default */
+    margin-top: 15px;
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.final-cta { padding: 80px 10%; }
+
+.cta-card {
+    background: linear-gradient(135deg, #0f172a 0%, #c718f3 100%); /* Deep Blue Gradient */
+    color: white;
+    padding: 60px;
+    border-radius: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.cta-text { flex: 1; }
+.cta-text h2 { font-size: 2.2rem; margin-bottom: 20px; }
+.cta-text p { color: #bfdbfe; margin-bottom: 30px; }
+
+.cta-buttons { display: flex; gap: 15px; }
+.btn-demo { background: #f59e0b; border: none; padding: 15px 25px; border-radius: 12px; font-weight: 700; cursor: pointer; }
+.btn-whatsapp { background: transparent; border: 1px solid white; color: white; padding: 15px 25px; border-radius: 12px; font-weight: 700; cursor: pointer; }
+
+.cta-contact { display: flex; flex-direction: column; gap: 25px; }
+.contact-item span { display: block; font-size: 0.75rem; color: #94a3b8; font-weight: 700; }
+.contact-item strong { display: block; margin-top: 5px; }
+
+.agency-section { padding: 40px 10%; }
+
+.agency-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 30px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.agency-text h3 { margin: 10px 0; font-size: 1.5rem; }
+.agency-text p { color: #64748b; margin: 0; }
+
+.agency-buttons { display: flex; gap: 10px; }
+
+.talk-btn {
+    background: #0055ff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.whatsapp-btn {
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 10%;
+    border-top: 1px solid #e2e8f0;
+    gap: 40px;
+}
+
+.footer-col { flex: 1; }
+
+.footer-col h4 { 
+    font-size: 0.8rem; 
+    color: #64748b; 
+    margin-bottom: 20px; 
+    letter-spacing: 1px;
+}
+
+.footer-col a, .footer-col p { 
+    display: block; 
+    margin-bottom: 12px; 
+    color: #1e293b; 
+    text-decoration: none; 
+    font-size: 0.95rem;
+}
+
+.social-icons span { margin-right: 10px; cursor: pointer; color: #64748b; }
